@@ -1,0 +1,8 @@
+requests
+beautifulsoup4
+pandas
+openpyxl
+tqdm
+playwright
+lxml
+ollama
