@@ -545,7 +545,7 @@ Texte de la page :
 
 def construire_lien_recherche_linkedin(nom_entreprise: str, nom_personne: str = "") -> str:
     """Génère un lien de recherche LinkedIn ."""
-    terme = f"{nom_personne} {nom_entreprie}".strip()
+    terme = f"{nom_personne} {nom_entreprise}".strip()
     terme_encode = urllib.parse.quote(terme)
     return f"https://www.linkedin.com/search/results/all/?keywords={terme_encode}"
 
